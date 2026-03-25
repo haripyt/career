@@ -1,0 +1,28 @@
+<script type='application/ld+json'> 
+{
+  "@context": "http://www.schema.org",
+  "@type": "product",
+  "brand": "Lenovo",
+  "name": "Phone 256gb black color",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgAhaMc7AXzbeyKnP9ek384LdYjr98kEAcGQ&s",
+  "aggregateRating": {
+    "@type": "aggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "350"
+  }
+}
+
+{
+  "@context": "http://www.schema.org",
+  "@type": "product",
+  "brand": "Hp",
+  "name": "Phone 256gb black color",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgAhaMc7AXzbeyKnP9ek384LdYjr98kEAcGQ&s",
+  "aggregateRating": {
+    "@type": "aggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "890"
+  }
+}
+ </script>
+
